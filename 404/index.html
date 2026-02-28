@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>403 Forbidden</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: #000000;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #888888;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .error-container {
+        text-align: center;
+        padding: 20px;
+    }
+
+    .error-code {
+        font-size: 140px;
+        font-weight: 700;
+        color: #5a5a5a;
+        line-height: 1;
+    }
+
+    .error-title {
+        font-size: 28px;
+        font-weight: 600;
+        margin-top: 20px;
+        color: #7a7a7a;
+    }
+
+    .error-message {
+        font-size: 14px;
+        margin-top: 15px;
+        color: #6a6a6a;
+    }
+
+    @media (max-width: 480px) {
+        .error-code {
+            font-size: 100px;
+        }
+
+        .error-title {
+            font-size: 22px;
+        }
+
+        .error-message {
+            font-size: 13px;
+        }
+    }
+</style>
+</head>
+<body>
+    <div class="error-container">
+        <div class="error-code">403</div>
+        <div class="error-title">Forbidden</div>
+        <div class="error-message">
+            Access to this resource on the server is denied!
+        </div>
+    </div>
+</body>
+</html>
